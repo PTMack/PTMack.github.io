@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="css/lib/bootstrap-icons.min.css"></link>
+
+</head>
+<!--Copy and pasted from the doc-->
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon-iphone-60x60.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="images/apple-touch-icon-ipad-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="images/apple-touch-icon-iphone-retina-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="images/apple-touch-icon-ipad-retina-152x152.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</head>
+<!--Partially copied and pasted from the HippoCrossing-->
+<body class="bg-dark">
+    <div class="col-12 d-flex justify-content-center align-item-center min-vh-100">
+        <div class="card coll-11 col-md-6 col-lg-6">
+            <!--Divided the code into 3 parts for each of the different segments of the page; Made these h# for different text scaling sizes-->
+            <!--Top with Temp. # and Humidity #-->
+            <div class="card">
+
+                <h1 class="col-12 text-center my-5">Weather App</h1>
+                <h4 class="form-label text-center" id="txtTempLabel">Temperature:</h4>
+                <h5 class="form-label text-center" id="txtTempData"></h5>
+
+                <br>
+                <h4 class="form-label text-center" id="txtHumidLabel">Humidity:</h4>
+                <h5 class="form-label text-center" id="txtHumidData"></h5>
+                
+            </div>
+
+            <!--Code for Status Image and its text, though I CANNOT for the life of me figure out how to center the image to fit in the div right-->
+            <div class="card d-flex text-center">
+                <h4 class="form-label text-center" id="txtClimateLabel">Conditions: </h4>
+                <img src="weather-img/temp.png" alt="" id="imgConditions" class="col-5 center align-item-center">
+                <br>
+                
+                <h3 class="form-label text-center" id="txtClimateData"></h3>
+            </div>
+
+            <div class="card">
+                <h6 id="txtDisclaimer" class="text-center"><small> API from Open Metro is licensed under the Attribution 4.0 International license:  https://open-meteo.com/en/docs</small></h6>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/lib/bootstrap.bundle.min.js"></script>
+    <script src="js/lib/sweetalert2@11.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
